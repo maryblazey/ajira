@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajira Digital - Your Next Job Is Online</title>
+    <meta name="description" content="Ajira Digital is Kenya's government digital-jobs program training young Kenyans for online work and connecting them to paid opportunities.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kenya-black': '#000000',
+                        'kenya-red': '#BB0000',
+                        'kenya-green': '#006600',
+                        'kenya-white': '#FFFFFF',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-kenya-white text-kenya-black font-sans">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-kenya-black shadow-lg">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-kenya-white font-display font-bold text-xl">
+                        Ajira Digital
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-kenya-white hover:text-kenya-red transition-colors">About</a>
+                    <a href="#programs" class="text-kenya-white hover:text-kenya-red transition-colors">Programs</a>
+                    <a href="#how-it-works" class="text-kenya-white hover:text-kenya-red transition-colors">How It Works</a>
+                    <a href="#success-stories" class="text-kenya-white hover:text-kenya-red transition-colors">Success Stories</a>
+                    <a href="#faq" class="text-kenya-white hover:text-kenya-red transition-colors">FAQ</a>
+                    <a href="#register" class="bg-kenya-red text-kenya-white px-6 py-2 rounded-full font-semibold hover:bg-kenya-red/90 transition-colors">
+                        Register Now
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-kenya-white p-2" aria-label="Toggle menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="#about" class="text-kenya-white hover:text-kenya-red transition-colors">About</a>
+                    <a href="#programs" class="text-kenya-white hover:text-kenya-red transition-colors">Programs</a>
+                    <a href="#how-it-works" class="text-kenya-white hover:text-kenya-red transition-colors">How It Works</a>
+                    <a href="#success-stories" class="text-kenya-white hover:text-kenya-red transition-colors">Success Stories</a>
+                    <a href="#faq" class="text-kenya-white hover:text-kenya-red transition-colors">FAQ</a>
+                    <a href="#register" class="bg-kenya-red text-kenya-white px-6 py-2 rounded-full font-semibold hover:bg-kenya-red/90 transition-colors text-center">
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden bg-kenya-white">
+            <!-- Accent Shape -->
+            <div class="absolute top-0 right-0 w-1/2 h-full opacity-10">
+                <div class="absolute top-20 right-20 w-64 h-64 bg-kenya-red rounded-full blur-3xl"></div>
+                <div class="absolute bottom-20 right-40 w-48 h-48 bg-kenya-green rounded-full blur-3xl"></div>
+            </div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32 relative">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="text-center md:text-left">
+                        <h1 class="font-display font-extrabold text-4xl md:text-5xl lg:text-6xl text-kenya-black leading-tight mb-6">
+                            Your Next Job Is <span class="text-kenya-red">Online</span>
+                        </h1>
+                        <p class="text-lg md:text-xl text-gray-700 mb-8">
+                            Get free training, mentorship, and access to real digital gigs. Turn your laptop or smartphone into a steady income.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                            <a href="#register" class="bg-kenya-red text-kenya-white px-8 py-3 rounded-full font-semibold hover:bg-kenya-red/90 transition-all hover:scale-105 shadow-lg">
+                                Register for Free Training
+                            </a>
+                            <a href="#success-stories" class="border-2 border-kenya-black text-kenya-black px-8 py-3 rounded-full font-semibold hover:bg-kenya-black hover:text-kenya-white transition-all">
+                                Watch the Story
+                            </a>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="https://placehold.co/600x400/1a1a1a/FFF?text=Young+Kenyan+working+on+laptop" 
+                             alt="Young Kenyan professional working on a laptop at home" 
+                             class="rounded-2xl shadow-2xl w-full">
+                        <div class="absolute -bottom-4 -left-4 bg-kenya-green text-kenya-white px-4 py-2 rounded-lg font-semibold">
+                            The Future Works Online
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="bg-kenya-black py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-display font-bold text-kenya-white mb-2">
+                            <span class="text-kenya-red">50,000+</span>
+                        </div>
+                        <p class="text-gray-300 text-sm md:text-base">Youth Trained</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-display font-bold text-kenya-white mb-2">
+                            <span class="text-kenya-green">47</span>
+                        </div>
+                        <p class="text-gray-300 text-sm md:text-base">Counties Reached</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-display font-bold text-kenya-white mb-2">
+                            <span class="text-kenya-red">200+</span>
+                        </div>
+                        <p class="text-gray-300 text-sm md:text-base">Training Centres</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-display font-bold text-kenya-white mb-2">
+                            <span class="text-kenya-green">KES 45K</span>
+                        </div>
+                        <p class="text-gray-300 text-sm md:text-base">Avg. Monthly Earnings</p>
+                    </div>
+                </div>
+                <p class="text-center text-gray-500 text-xs mt-6">*Illustrative placeholder figures - to be replaced with verified data</p>
+            </div>
+        </section>
+
+        <!-- About / Why Ajira -->
+        <section id="about" class="py-20 bg-kenya-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-kenya-black mb-4">
+                        Why Ajira Digital?
+                    </h2>
+                    <p class="text-gray-600 max-w-3xl mx-auto text-lg">
+                        Ajira Digital is a Ministry of ICT initiative empowering young Kenyans with digital skills for the global gig economy. We believe every young person deserves dignified work and the opportunity to earn a living from anywhere.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition-shadow group">
+                        <div class="w-14 h-14 bg-kenya-green/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-kenya-green/20 transition-colors">
+                            <i data-lucide="graduation-cap" class="w-8 h-8 text-kenya-green"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-kenya-black mb-3">Free Training</h3>
+                        <p class="text-gray-600">
+                            Access world-class digital skills training at no cost. Learn virtual assistance, data entry, content writing, software development, and more.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition-shadow group">
+                        <div class="w-14 h-14 bg-kenya-red/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-kenya-red/20 transition-colors">
+                            <i data-lucide="users" class="w-8 h-8 text-kenya-red"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-kenya-black mb-3">Mentorship</h3>
+                        <p class="text-gray-600">
+                            Get guidance from experienced digital workers who've been where you are. Learn the tricks of the trade and avoid common pitfalls.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition-shadow group">
+                        <div class="w-14 h-14 bg-kenya-green/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-kenya-green/20 transition-colors">
+                            <i data-lucide="briefcase" class="w-8 h-8 text-kenya-green"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-kenya-black mb-3">Access to Real Gigs</h3>
+                        <p class="text-gray-600">
+                            Connect directly with paying clients and platforms. We bridge the gap between skills and opportunity, helping you start earning fast.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section id="how-it-works" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-kenya-black mb-4">
+                        How It Works
+                    </h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                        Your journey to online income in four simple steps
+                    </p>
+                </div>
+                
+                <div class="relative">
+                    <!-- Connecting Line -->
+                    <div class="hidden md:block absolute top-1/2 left-0 right-0 h-1 bg-gray-200 -translate-y-1/2"></div>
+                    
+                    <div class="grid md:grid-cols-4 gap-8 relative">
+                        <!-- Step 1 -->
+                        <div class="text-center relative">
+                            <div class="w-16 h-16 bg-kenya-red text-kenya-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-display font-bold relative z-10">
+                                1
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Register</h3>
+                            <p class="text-gray-600 text-sm">
+                                Sign up for free at any Ajira Digital centre or online. No degree required.
+                            </p>
+                        </div>
+                        
+                        <!-- Step 2 -->
+                        <div class="text-center relative">
+                            <div class="w-16 h-16 bg-kenya-green text-kenya-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-display font-bold relative z-10">
+                                2
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Train</h3>
+                            <p class="text-gray-600 text-sm">
+                                Complete hands-on training in your chosen skill track. Learn at your own pace.
+                            </p>
+                        </div>
+                        
+                        <!-- Step 3 -->
+                        <div class="text-center relative">
+                            <div class="w-16 h-16 bg-kenya-black text-kenya-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-display font-bold relative z-10">
+                                3
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Get Certified</h3>
+                            <p class="text-gray-600 text-sm">
+                                Earn your Ajira Digital certification and build your professional profile.
+                            </p>
+                        </div>
+                        
+                        <!-- Step 4 -->
+                        <div class="text-center relative">
+                            <div class="w-16 h-16 bg-kenya-red text-kenya-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-display font-bold relative z-10">
+                                4
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Start Earning</h3>
+                            <p class="text-gray-600 text-sm">
+                                Connect with clients, land your first gigs, and build your online career.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs / Skills Tracks -->
+        <section id="programs" class="py-20 bg-kenya-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-kenya-black mb-4">
+                        Programs & Skills Tracks
+                    </h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                        Choose your path and master in-demand digital skills
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="border border-gray-200 rounded-2xl p-6 hover:border-kenya-red hover:shadow-lg transition-all group">
+                        <div class="w-12 h-12 bg-kenya-green/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-kenya-green/20 transition-colors">
+                            <i data-lucide="headphones" class="w-6 h-6 text-kenya-green"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Virtual Assistance</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Support businesses remotely with admin tasks, scheduling, email management, and more.
+                        </p>
+                        <a href="#" class="text-kenya-red font-semibold text-sm hover:underline">Learn more →</a>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="border border-gray-200 rounded-2xl p-6 hover:border-kenya-red hover:shadow-lg transition-all group">
+                        <div class="w-12 h-12 bg-kenya-red/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-kenya-red/20 transition-colors">
+                            <i data-lucide="keyboard" class="w-6 h-6 text-kenya-red"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Data Entry & Transcription</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Convert audio to text, enter data accurately, and manage digital documents for clients.
+                        </p>
+                        <a href="#" class="text-kenya-red font-semibold text-sm hover:underline">Learn more →</a>
+                    </div>
+                    
+                    <!-- Card 3 -->
+                    <div class="border border-gray-200 rounded-2xl p-6 hover:border-kenya-red hover:shadow-lg transition-all group">
+                        <div class="w-12 h-12 bg-kenya-green/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-kenya-green/20 transition-colors">
+                            <i data-lucide="pen-tool" class="w-6 h-6 text-kenya-green"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Content Writing & Translation</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Create compelling content, write articles, and translate documents for global audiences.
+                        </p>
+                        <a href="#" class="text-kenya-red font-semibold text-sm hover:underline">Learn more →</a>
+                    </div>
+                    
+                    <!-- Card 4 -->
+                    <div class="border border-gray-200 rounded-2xl p-6 hover:border-kenya-red hover:shadow-lg transition-all group">
+                        <div class="w-12 h-12 bg-kenya-red/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-kenya-red/20 transition-colors">
+                            <i data-lucide="code" class="w-6 h-6 text-kenya-red"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Web & Software Development</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Build websites, mobile apps, and software solutions for businesses worldwide.
+                        </p>
+                        <a href="#" class="text-kenya-red font-semibold text-sm hover:underline">Learn more →</a>
+                    </div>
+                    
+                    <!-- Card 5 -->
+                    <div class="border border-gray-200 rounded-2xl p-6 hover:border-kenya-red hover:shadow-lg transition-all group">
+                        <div class="w-12 h-12 bg-kenya-green/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-kenya-green/20 transition-colors">
+                            <i data-lucide="megaphone" class="w-6 h-6 text-kenya-green"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Digital Marketing</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Manage social media, run ad campaigns, and help businesses grow their online presence.
+                        </p>
+                        <a href="#" class="text-kenya-red font-semibold text-sm hover:underline">Learn more →</a>
+                    </div>
+                    
+                    <!-- Card 6 -->
+                    <div class="border border-gray-200 rounded-2xl p-6 hover:border-kenya-red hover:shadow-lg transition-all group">
+                        <div class="w-12 h-12 bg-kenya-red/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-kenya-red/20 transition-colors">
+                            <i data-lucide="palette" class="w-6 h-6 text-kenya-red"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-kenya-black mb-2">Graphic Design</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Create stunning visuals, logos, and marketing materials for clients across industries.
+                        </p>
+                        <a href="#" class="text-kenya-red font-semibold text-sm hover:underline">Learn more →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories -->
+        <section id="success-stories" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-kenya-black mb-4">
+                        Success Stories
+                    </h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                        Real Kenyans transforming their lives through digital work
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Story 1 -->
+                    <div class="bg-kenya-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/60x60/1a1a1a/FFF?text=AW" 
+                                 alt="A young woman from Nairobi smiling" 
+                                 class="w-14 h-14 rounded-full object-cover mr-4">
+                            <div>
+                                <h4 class="font-display font-bold text-kenya-black">Amina Wanjiku</h4>
+                                <p class="text-gray-500 text-sm">Nairobi</p>
+                            </div>
+                        </div>
+                        <div class="relative mb-4">
+                            <span class="text-6xl text-kenya-red/20 font-display absolute -top-2 -left-2">"</span>
+                            <p class="text-gray-700 relative z-10 pl-6">
+                                I was struggling to find work after college. Ajira Digital trained me in virtual assistance, and now I earn KES 60,000 monthly working from home. I've even hired two other youth!
+                            </p>
+                        </div>
+                        <div class="flex items-center text-kenya-green text-sm font-semibold">
+                            <i data-lucide="check-circle" class="w-4 h-4 mr-2"></i>
+                            Virtual Assistant
+                        </div>
+                    </div>
+                    
+                    <!-- Story 2 -->
+                    <div class="bg-kenya-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/60x60/1a1a1a/FFF?text=JO" 
+                                 alt="A young man from Mombasa with a laptop" 
+                                 class="w-14 h-14 rounded-full object-cover mr-4">
+                            <div>
+                                <h4 class="font-display font-bold text-kenya-black">John Omondi</h4>
+                                <p class="text-gray-500 text-sm">Mombasa</p>
+                            </div>
+                        </div>
+                        <div class="relative mb-4">
+                            <span class="text-6xl text-kenya-green/20 font-display absolute -top-2 -left-2">"</span>
+                            <p class="text-gray-700 relative z-10 pl-6">
+                                As a person living with disability, getting a job was hard. Ajira gave me transcription training, and now I support my family entirely from online work. Dignified work is possible.
+                            </p>
+                        </div>
+                        <div class="flex items-center text-kenya-red text-sm font-semibold">
+                            <i data-lucide="check-circle" class="w-4 h-4 mr-2"></i>
+                            Transcriptionist
+                        </div>
+                    </div>
+                    
+                    <!-- Story 3 -->
+                    <div class="bg-kenya-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/60x60/1a1a1a/FFF?text=PC" 
+                                 alt="A young woman from Kisii celebrating" 
+                                 class="w-14 h-14 rounded-full object-cover mr-4">
+                            <div>
+                                <h4 class="font-display font-bold text-kenya-black">Purity Chebet</h4>
+                                <p class="text-gray-500 text-sm">Kisii</p>
+                            </div>
+                        </div>
+                        <div class="relative mb-4">
+                            <span class="text-6xl text-kenya-red/20 font-display absolute -top-2 -left-2">"</span>
+                            <p class="text-gray-700 relative z-10 pl-6">
+                                I started with zero tech skills. Six months later, I'm a freelance web developer earning in dollars. Ajira opened a door I didn't know existed.
+                            </p>
+                        </div>
+                        <div class="flex items-center text-kenya-green text-sm font-semibold">
+                            <i data-lucide="check-circle" class="w-4 h-4 mr-2"></i>
+                            Web Developer
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners Strip -->
+        <section class="py-12 bg-kenya-white border-y border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <p class="text-center text-gray-500 text-sm mb-8 uppercase tracking-wider">Powered by</p>
+                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                    <div class="bg-gray-100 px-8 py-4 rounded-lg">
+                        <span class="text-gray-400 font-display font-bold text-lg">Ministry of ICT</span>
+                    </div>
+                    <div class="bg-gray-100 px-8 py-4 rounded-lg">
+                        <span class="text-gray-400 font-display font-bold text-lg">KEPSA</span>
+                    </div>
+                    <div class="bg-gray-100 px-8 py-4 rounded-lg">
+                        <span class="text-gray-400 font-display font-bold text-lg">Mastercard Foundation</span>
+                    </div>
+                    <div class="bg-gray-100 px-8 py-4 rounded-lg">
+                        <span class="text-gray-400 font-display font-bold text-lg">UNDP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="py-20 bg-kenya-white">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-kenya-black mb-4">
+                        Frequently Asked Questions
+                    </h2>
+                    <p class="text-gray-600 text-lg">
+                        Got questions? We've got answers.
+                    </p>
+                </div>
+                
+                <div class="space-y-4">
+                    <!-- FAQ Item 1 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                            <span class="font-semibold text-kenya-black">Is the training really free?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4">
+                            <p class="text-gray-600">
+                                Yes! All Ajira Digital training is completely free. We're a government initiative committed to empowering youth with digital skills at no cost.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 2 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                            <span class="font-semibold text-kenya-black">Do I need a university degree?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4">
+                            <p class="text-gray-600">
+                                No degree required! We welcome all youth aged 18-35 regardless of educational background. What matters is your willingness to learn and work hard.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 3 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                            <span class="font-semibold text-kenya-black">What equipment do I need?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4">
+                            <p class="text-gray-600">
+                                You need a smartphone or laptop, and reliable internet access. If you don't have these, visit any Ajira Digital centre where we provide free computer and internet access.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 4 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                            <span class="font-semibold text-kenya-black">How do I get paid?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4">
+                            <p class="text-gray-600">
+                                Payments are made directly through platforms like Upwork, Fiverr, or client agreements. We train you on how to set up secure payment methods including M-Pesa and bank transfers.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 5 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                            <span class="font-semibold text-kenya-black">Is there a centre near me?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4">
+                            <p class="text-gray-600">
+                                We have over 200 training centres across all 47 counties. Visit our website or call our hotline to find the centre closest to you.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 6 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden">
+                        <button class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                            <span class="font-semibold text-kenya-black">How long does training take?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-4">
+                            <p class="text-gray-600">
+                                Training duration varies by skill track, typically 2-8 weeks. You can learn at your own pace, and we offer both in-person and online options.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Banner -->
+        <section id="register" class="py-20 bg-kenya-red">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="font-display font-bold text-3xl md:text-4xl text-kenya-white mb-4">
+                    Ready to Start Earning Online?
+                </h2>
+                <p class="text-kenya-white/90 text-lg mb-8 max-w-2xl mx-auto">
+                    Join thousands of young Kenyans already building their digital careers. Your future starts now.
+                </p>
+                
+                <form class="max-w-md mx-auto" onsubmit="event.preventDefault(); alert('Registration form submitted! (Front-end demo only)');">
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <input type="email" 
+                               placeholder="Enter your email" 
+                               class="flex-1 px-6 py-3 rounded-full text-kenya-black placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-kenya-white"
+                               required>
+                        <button type="submit" 
+                                class="bg-kenya-black text-kenya-white px-8 py-3 rounded-full font-semibold hover:bg-kenya-black/90 transition-colors">
+                            Register Now
+                        </button>
+                    </div>
+                    <p class="text-kenya-white/70 text-sm mt-4">
+                        Or call us: <a href="tel:+254700000000" class="underline hover:text-kenya-white">+254 700 000 000</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-kenya-black text-kenya-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Brand -->
+                <div>
+                    <h3 class="font-display font-bold text-xl mb-4">Ajira Digital</h3>
+                    <p class="text-gray-400 text-sm">
+                        Empowering Kenyan youth with digital skills for the global gig economy.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#about" class="hover:text-kenya-white transition-colors">About</a></li>
+                        <li><a href="#programs" class="hover:text-kenya-white transition-colors">Programs</a></li>
+                        <li><a href="#how-it-works" class="hover:text-kenya-white transition-colors">How It Works</a></li>
+                        <li><a href="#faq" class="hover:text-kenya-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Programs -->
+                <div>
+                    <h4 class="font-semibold mb-4">Programs</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-kenya-white transition-colors">Virtual Assistance</a></li>
+                        <li><a href="#" class="hover:text-kenya-white transition-colors">Data Entry</a></li>
+                        <li><a href="#" class="hover:text-kenya-white transition-colors">Content Writing</a></li>
+                        <li><a href="#" class="hover:text-kenya-white transition-colors">Web Development</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>Ministry of ICT</li>
+                        <li>Nairobi, Kenya</li>
+                        <li><a href="tel:+254700000000" class="hover:text-kenya-white transition-colors">+254 700 000 000</a></li>
+                        <li><a href="mailto:info@ajira.go.ke" class="hover:text-kenya-white transition-colors">info@ajira.go.ke</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Social Icons & Bottom Bar -->
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <!-- Social Icons -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-kenya-red transition-colors" aria-label="Facebook">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-kenya-red transition-colors" aria-label="Twitter">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-kenya-red transition-colors" aria-label="Instagram">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-kenya-red transition-colors" aria-label="LinkedIn">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                    </div>
+                    
+                    <!-- Copyright -->
+                    <p class="text-gray-500 text-sm">
+                        © 2024 Ajira Digital. All rights reserved.
+                    </p>
+                </div>
+                
+                <!-- Kenya Flag Border -->
+                <div class="mt-6 h-1 flex">
+                    <div class="flex-1 bg-kenya-black"></div>
+                    <div class="flex-1 bg-kenya-red"></div>
+                    <div class="flex-1 bg-kenya-green"></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vanilla JS for Interactivity -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        // FAQ Accordion
+        const faqBtns = document.querySelectorAll('.faq-btn');
+        
+        faqBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('i');
+                
+                // Toggle current item
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+                
+                // Close other items (optional - remove if you want multiple open)
+                faqBtns.forEach(otherBtn => {
+                    if (otherBtn !== btn) {
+                        otherBtn.nextElementSibling.classList.add('hidden');
+                        otherBtn.querySelector('i').classList.remove('rotate-180');
+                    }
+                });
+            });
+        });
+        
+        // Smooth scroll for anchor links (backup for browsers that don't support CSS scroll-behavior)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
